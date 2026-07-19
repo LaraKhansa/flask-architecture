@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "flask-new"
+version = "1.0.0"
+description = "Scaffold a new Flask project using the modular blueprint auto-registration architecture"
+requires-python = ">=3.9"
+dependencies = [
+    "typer>=0.12",
+    "questionary>=2.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+flask-new = "flask_new.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["flask_new"]
